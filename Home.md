@@ -19,5 +19,5 @@ To enhance user experience and prevent potential data loss, we modified the HTML
 
 With adding the target="_blank" modifications, clicking on "Download the SVG file for the following" links will now open the respective files in new tabs. .
 
-Conclusion
+# Conclusion
 This wiki page serves as a log of my contributions and progress in the Umple project. I will continue to update it as I work on more tasks and contribute to the project.
