@@ -14,19 +14,9 @@ sudo ln -s /usr/bin/python3 /usr/bin/python
 ## Issue Resolved - #1906
 In the original version of UmpleOnline's compiler.php file, the HTML code for generating download links for SVG files opened the downloaded files in the same tab. This behavior could lead to the unintended loss of work if a user navigates back to the UmpleOnline editor.
 
-To enhance user experience and prevent potential data loss, we modified the HTML code responsible for generating these download links. The key change involved adding the target="_blank" attribute to both the GraphViz and SVG file download links. This attribute instructs the web browser to open the linked document in a new tab or window, instead of navigating away from the current page.
+To enhance user experience and prevent potential data loss, we modified the HTML code responsible for generating these download links. The key change involved adding the target="_blank" attribute to both the SVG file download links. This attribute instructs the web browser to open the linked document in a new tab or window, instead of navigating away from the current page.
 
-Original Code:
-
-html
-Copy code
-$html = "<a href=\"$gvlink\">Download the GraphViz file for the following</a>&nbsp;<a href=\"$svglink\">Download the SVG file for the following</a>&nbsp;<br/>{$errhtml}&nbsp;<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" height=\"2000\" width=\"2000\">";
-Modified Code:
-
-html
-Copy code
-$html = "<a target=\"_blank\" href=\"$gvlink\">Download the GraphViz file for the following</a>&nbsp;<a target=\"_blank\" href=\"$svglink\">Download the SVG file for the following</a>&nbsp;<br/>{$errhtml}&nbsp;<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" height=\"2000\" width=\"2000\">";
-With these modifications, clicking on "Download the SVG file for the following" links will now open the respective files in new tabs. .
+With adding the target="_blank" modifications, clicking on "Download the SVG file for the following" links will now open the respective files in new tabs. .
 
 Conclusion
 This wiki page serves as a log of my contributions and progress in the Umple project. I will continue to update it as I work on more tasks and contribute to the project.
